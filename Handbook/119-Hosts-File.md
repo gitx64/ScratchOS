@@ -1,12 +1,12 @@
-# 119-Hosts-File
+# 119: Hosts-File
 
-## Purpose
+## Overview
 The `/etc/hosts` file is used to provide local network name resolution.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/hosts` file:
    ```bash
    cat > /etc/hosts << "EOF"
@@ -22,9 +22,7 @@ The `/etc/hosts` file is used to provide local network name resolution.
    EOF
    ```
 
-## Expected Outcome
+## Verification
 The `/etc/hosts` file is configured with the local hostname.
 
 [⬅️ Previous Step](118-General-Network.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](120-Managing-Devices.md)
-
-Built with ❤️ for ScratchOS.

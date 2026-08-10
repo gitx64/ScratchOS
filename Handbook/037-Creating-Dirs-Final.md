@@ -1,12 +1,12 @@
-# 037-Creating-Dirs-Final
+# 037: Creating-Dirs-Final
 
-## Purpose
+## Overview
 This chapter explains how to create the standard FHS-compliant directory structure for the final system.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the base directory structure:
    ```bash
    mkdir -pv /{boot,home,mnt,opt,srv}
@@ -33,9 +33,7 @@ This chapter explains how to create the standard FHS-compliant directory structu
    chmod -v a+wt /tmp /var/tmp
    ```
 
-## Expected Outcome
+## Verification
 The complete directory structure for ScratchOS is created.
 
 [⬅️ Previous Step](036-Virtual-FS.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](038-Essential-Symlinks.md)
-
-Built with ❤️ for ScratchOS.

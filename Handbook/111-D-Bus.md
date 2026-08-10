@@ -1,13 +1,13 @@
-# 111-D-Bus
+# 111: D-Bus
 
-## Purpose
+## Overview
 D-Bus is a message bus system, a simple way for applications to talk to one another.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for D-Bus-1.16.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf dbus-1.16.2.tar.xz
@@ -35,9 +35,7 @@ D-Bus is a message bus system, a simple way for applications to talk to one anot
    ln -sfv /etc/machine-id /var/lib/dbus/machine-id
    ```
 
-## Expected Outcome
+## Verification
 The D-Bus daemon and libraries are installed.
 
 [⬅️ Previous Step](110-Systemd.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](112-Man-DB.md)
-
-Built with ❤️ for ScratchOS.

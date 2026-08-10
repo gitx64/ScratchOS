@@ -1,13 +1,13 @@
-# 033-Binutils-Pass-2
+# 033: Binutils-Pass-2
 
-## Purpose
+## Overview
 The Binutils package contains a linker, an assembler, and other tools for handling object files. This second pass is built to be used in the chroot environment.
 
-## Prerequisites
+## Before You Begin
 - The cross-toolchain must be installed.
 - Sources for Binutils-2.46.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf binutils-2.46.0.tar.xz
@@ -38,9 +38,7 @@ The Binutils package contains a linker, an assembler, and other tools for handli
    rm -v $SOS/usr/lib/lib{bfd,ctf,ctf-nobfd,opcodes,sframe}.{a,la}
    ```
 
-## Expected Outcome
+## Verification
 The Binutils tools are installed in `$SOS/usr/bin`.
 
 [⬅️ Previous Step](032-Xz.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](034-GCC-Pass-2.md)
-
-Built with ❤️ for ScratchOS.

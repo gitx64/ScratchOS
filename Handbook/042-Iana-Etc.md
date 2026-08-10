@@ -1,26 +1,24 @@
-# 042-Iana-Etc
+# 042: Iana-Etc
 
-## Purpose
+## Overview
 The Iana-Etc package provides data for network services and protocols.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
-- Sources for Iana-Etc-20250202 must be available.
+- Sources for Iana-Etc-20260202 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
-   tar -xf iana-etc-20250202.tar.gz
-   cd iana-etc-20250202
+   tar -xf iana-etc-20260202.tar.gz
+   cd iana-etc-20260202
    ```
 2. Install the data:
    ```bash
    cp services protocols /etc
    ```
 
-## Expected Outcome
+## Verification
 The `/etc/services` and `/etc/protocols` files are in place.
 
 [⬅️ Previous Step](041-Man-pages.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](043-Glibc-Native.md)
-
-Built with ❤️ for ScratchOS.

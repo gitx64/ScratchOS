@@ -1,13 +1,13 @@
-# 071-Bison
+# 071: Bison
 
-## Purpose
+## Overview
 The Bison package contains a general-purpose parser generator. It is used to create parsers for many different languages.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Bison-3.8.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf bison-3.8.2.tar.xz
@@ -23,9 +23,7 @@ The Bison package contains a general-purpose parser generator. It is used to cre
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `bison` binary and its related files are installed in `/usr/bin`.
 
 [⬅️ Previous Step](070-Gettext.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](072-Grep-Native.md)
-
-Built with ❤️ for ScratchOS.

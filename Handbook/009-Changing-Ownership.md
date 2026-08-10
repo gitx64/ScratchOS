@@ -1,14 +1,14 @@
 # 009: Changing Ownership to the Build User
 
-## Purpose
+## Overview
 By default, all directories on the **ScratchOS (SOS)** partition are owned by the `root` user. However, for the build process, the unprivileged `sos` user needs write access to specific directories within the SOS partition to compile and install temporary tools. This step changes the ownership of those directories to the `sos` user.
 
-## Prerequisites
+## Before You Begin
 - The `sos` user and group must already be created.
 - Root privileges on the host system.
 - The `$SOS` variable correctly set.
 
-## Step-by-Step Procedure
+## Procedure
 Run the following commands as `root` to grant the `sos` user ownership of the target directories:
 
 1.  **Change Ownership of Core Directories:**
@@ -24,10 +24,8 @@ Run the following commands as `root` to grant the `sos` user ownership of the ta
     esac
     ```
 
-## Expected Outcome
+## Verification
 The `sos` user becomes the owner of the `usr`, `var`, `etc`, and `tools` directories within the **SOS** partition, providing the necessary permissions for the compilation phase.
 
 ---
 [⬅️ Previous Step](./008-Adding-User.md) | [🏠 Index](./000-Index.md) | [Next Step ➡️](./010-Setting-Password.md)
-
-*Built with ❤️ and source code by the ScratchOS Team.*

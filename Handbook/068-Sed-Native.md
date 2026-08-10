@@ -1,13 +1,13 @@
-# 068-Sed-Native
+# 068: Sed-Native
 
-## Purpose
+## Overview
 The Sed package contains a stream editor. This is the final, native installation of the package.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Sed-4.9 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf sed-4.9.tar.xz
@@ -26,9 +26,7 @@ The Sed package contains a stream editor. This is the final, native installation
    install -m644 doc/sed.html /usr/share/doc/sed-4.9
    ```
 
-## Expected Outcome
+## Verification
 The native `sed` binary and its documentation are installed.
 
 [⬅️ Previous Step](067-Ncurses-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](069-Psmisc.md)
-
-Built with ❤️ for ScratchOS.

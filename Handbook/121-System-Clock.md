@@ -1,12 +1,12 @@
-# 121-System-Clock
+# 121: System-Clock
 
-## Purpose
+## Overview
 This chapter explains how to configure the system clock and time zone for ScratchOS.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/adjtime` file to tell the system whether the hardware clock is set to local time or UTC (UTC is recommended):
    ```bash
    cat > /etc/adjtime << "EOF"
@@ -20,9 +20,7 @@ This chapter explains how to configure the system clock and time zone for Scratc
    ln -sfv /usr/share/zoneinfo/Europe/London /etc/localtime
    ```
 
-## Expected Outcome
+## Verification
 The system clock and time zone are configured.
 
 [⬅️ Previous Step](120-Managing-Devices.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](122-Linux-Console.md)
-
-Built with ❤️ for ScratchOS.

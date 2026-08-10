@@ -1,13 +1,13 @@
-# 052-Flex
+# 052: Flex
 
-## Purpose
+## Overview
 The Flex package contains a utility for generating programs that recognize patterns in text.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Flex-2.6.4 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf flex-2.6.4.tar.gz
@@ -29,9 +29,7 @@ The Flex package contains a utility for generating programs that recognize patte
    ln -sv flex /usr/bin/lex
    ```
 
-## Expected Outcome
+## Verification
 The `flex` binary and its related library are installed.
 
 [⬅️ Previous Step](051-Bc.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](053-Tcl.md)
-
-Built with ❤️ for ScratchOS.

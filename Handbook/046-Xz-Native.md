@@ -1,13 +1,13 @@
-# 046-Xz-Native
+# 046: Xz-Native
 
-## Purpose
+## Overview
 The Xz package contains programs for compressing and decompressing files. This is the final, native build of the package.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Xz-5.8.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf xz-5.8.2.tar.xz
@@ -25,9 +25,7 @@ The Xz package contains programs for compressing and decompressing files. This i
    make install
    ```
 
-## Expected Outcome
+## Verification
 The native `xz` utility and libraries are installed.
 
 [⬅️ Previous Step](045-Bzip2.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](047-Zstd.md)
-
-Built with ❤️ for ScratchOS.

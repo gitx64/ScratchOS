@@ -1,13 +1,13 @@
-# 082-Autoconf
+# 082: Autoconf
 
-## Purpose
+## Overview
 The Autoconf package contains programs for producing shell scripts that can automatically configure source code.
 
-## Prerequisites
+## Before You Begin
 - Perl and M4 must be installed.
 - Sources for Autoconf-2.72 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf autoconf-2.72.tar.xz
@@ -23,9 +23,7 @@ The Autoconf package contains programs for producing shell scripts that can auto
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `autoconf` binary and its related macros are installed in `/usr/bin`.
 
 [⬅️ Previous Step](081-Intltool.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](083-Automake.md)
-
-Built with ❤️ for ScratchOS.

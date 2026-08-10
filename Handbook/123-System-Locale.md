@@ -1,12 +1,12 @@
-# 123-System-Locale
+# 123: System-Locale
 
-## Purpose
+## Overview
 The system locale defines the language, character encoding, and other regional preferences.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/locale.conf` file:
    ```bash
    cat > /etc/locale.conf << "EOF"
@@ -14,9 +14,7 @@ The system locale defines the language, character encoding, and other regional p
    EOF
    ```
 
-## Expected Outcome
+## Verification
 The system locale is set to British English with UTF-8 encoding.
 
 [⬅️ Previous Step](122-Linux-Console.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](124-Inputrc.md)
-
-Built with ❤️ for ScratchOS.

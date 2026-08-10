@@ -1,13 +1,13 @@
-# 065-GCC-Native
+# 065: GCC-Native
 
-## Purpose
+## Overview
 The GCC package contains the GNU compiler collection. This is the final, native build of the compiler that will live on the finished system.
 
-## Prerequisites
+## Before You Begin
 - GMP, MPFR, and MPC must be installed.
 - Sources for GCC-15.2.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf gcc-15.2.0.tar.xz
@@ -49,9 +49,7 @@ The GCC package contains the GNU compiler collection. This is the final, native 
            /usr/lib/bfd-plugins/
    ```
 
-## Expected Outcome
+## Verification
 The final native GCC compiler is installed in `/usr/bin`.
 
 [⬅️ Previous Step](064-Shadow.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](066-Pkgconf.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 070-Gettext
+# 070: Gettext
 
-## Purpose
+## Overview
 The Gettext package contains utilities for internationalization and localization. These allow programs to be compiled with support for multiple languages.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Gettext-1.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf gettext-1.0.tar.xz
@@ -26,9 +26,7 @@ The Gettext package contains utilities for internationalization and localization
    chmod -v 0755 /usr/lib/preloadable_libintl.so
    ```
 
-## Expected Outcome
+## Verification
 The Gettext utilities and libraries are installed.
 
 [⬅️ Previous Step](069-Psmisc.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](071-Bison.md)
-
-Built with ❤️ for ScratchOS.

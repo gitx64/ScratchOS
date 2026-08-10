@@ -1,13 +1,13 @@
-# 095-Diffutils-Native
+# 095: Diffutils-Native
 
-## Purpose
+## Overview
 The Diffutils package contains programs that show the differences between files or directories. This is the final, native installation.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Diffutils-3.12 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf diffutils-3.12.tar.xz
@@ -23,9 +23,7 @@ The Diffutils package contains programs that show the differences between files 
    make install
    ```
 
-## Expected Outcome
+## Verification
 The native `diff` and `cmp` binaries are installed in `/usr/bin`.
 
 [⬅️ Previous Step](094-Check.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](096-Gawk-Native.md)
-
-Built with ❤️ for ScratchOS.

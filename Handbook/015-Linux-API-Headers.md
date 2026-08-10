@@ -1,13 +1,13 @@
-# 015-Linux-API-Headers
+# 015: Linux-API-Headers
 
-## Purpose
+## Overview
 The Linux API Headers allow the C library (Glibc) to communicate with the kernel. These headers are essential for building the core system libraries.
 
-## Prerequisites
+## Before You Begin
 - You must be logged in as the `sos` user.
 - Sources for Linux-6.18.10 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf linux-6.18.10.tar.xz
@@ -24,9 +24,7 @@ The Linux API Headers allow the C library (Glibc) to communicate with the kernel
    cp -rv usr/include/* $SOS/usr/include
    ```
 
-## Expected Outcome
+## Verification
 The Linux kernel API headers are installed in `$SOS/usr/include`.
 
 [⬅️ Previous Step](014-GCC-Pass-1.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](016-Glibc.md)
-
-Built with ❤️ for ScratchOS.

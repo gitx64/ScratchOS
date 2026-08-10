@@ -1,12 +1,12 @@
-# 125-Shells-File
+# 125: Shells-File
 
-## Purpose
+## Overview
 The `/etc/shells` file contains a list of valid shells on the system.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/shells` file:
    ```bash
    cat > /etc/shells << "EOF"
@@ -21,9 +21,7 @@ The `/etc/shells` file contains a list of valid shells on the system.
    EOF
    ```
 
-## Expected Outcome
+## Verification
 The `/etc/shells` file is created, enabling programs to identify valid command shells.
 
 [⬅️ Previous Step](124-Inputrc.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](126-Fstab.md)
-
-Built with ❤️ for ScratchOS.

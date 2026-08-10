@@ -1,13 +1,13 @@
-# 020-Bash
+# 020: Bash
 
-## Purpose
+## Overview
 The Bash package contains the Bourne-Again SHell. This is the primary command-line interface for our ScratchOS.
 
-## Prerequisites
+## Before You Begin
 - The cross-toolchain and Ncurses must be installed.
 - Sources for Bash-5.3 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf bash-5.3.tar.gz
@@ -31,9 +31,7 @@ The Bash package contains the Bourne-Again SHell. This is the primary command-li
    ln -sv bash $SOS/usr/bin/sh
    ```
 
-## Expected Outcome
+## Verification
 The `bash` binary is installed in `$SOS/usr/bin` and is ready for use.
 
 [⬅️ Previous Step](019-Ncurses.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](021-Coreutils.md)
-
-Built with ❤️ for ScratchOS.

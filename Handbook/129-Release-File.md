@@ -1,19 +1,19 @@
-# 129-Release-File
+# 129: Release-File
 
-## Purpose
+## Overview
 The `/etc/sos-release` file (and `/etc/os-release`) contains information that identifies the operating system.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/sos-release` file:
    ```bash
    cat > /etc/sos-release << "EOF"
    DISTRIB_ID="ScratchOS"
    DISTRIB_RELEASE="13.0"
    DISTRIB_CODENAME="Initial"
-   DISTRIB_DESCRIPTION="ScratchOS - Built with Gemini CLI"
+   DISTRIB_DESCRIPTION="ScratchOS 13.0 (systemd)"
    EOF
    ```
 2. Create the standard `/etc/os-release` file:
@@ -27,9 +27,7 @@ The `/etc/sos-release` file (and `/etc/os-release`) contains information that id
    EOF
    ```
 
-## Expected Outcome
+## Verification
 The system is properly identified as ScratchOS.
 
 [⬅️ Previous Step](128-GRUB-Setup.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](130-Final-Cleanup.md)
-
-Built with ❤️ for ScratchOS.

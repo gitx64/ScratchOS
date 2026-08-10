@@ -1,14 +1,14 @@
 # 006: Mounting the SOS Partition
 
-## Purpose
+## Overview
 After creating the filesystem, the next step in the **ScratchOS (SOS)** build process is to mount it so that your host system can access and write data to it. This partition will serve as the root directory for your new operating system throughout the construction process.
 
-## Prerequisites
+## Before You Begin
 - A target partition formatted with the `ext4` filesystem (e.g., `/dev/vdb1`).
-- The `$SOS` environment variable correctly set to your desired mount point (e.g., `/mnt/sos`) ; command: `export $SOS=/mnt/sos`.
+- The `$SOS` environment variable correctly set to your desired mount point (e.g., `/mnt/sos`) ; command: `export SOS=/mnt/sos`.
 - Root privileges on the host system.
 
-## Step-by-Step Procedure
+## Procedure
 1.  **Create the Mount Point:**
     First, create the directory where the **SOS** partition will be mounted. Ensure the `$SOS` variable is set before running this command.
     ```bash
@@ -28,10 +28,8 @@ After creating the filesystem, the next step in the **ScratchOS (SOS)** build pr
     ```
     *Note: Replace `/dev/vdb2` with your actual swap partition name.*
 
-## Expected Outcome
+## Verification
 The **ScratchOS** partition is successfully mounted to the location specified by the `$SOS` variable, allowing you to begin populating it with directories and files.
 
 ---
 [⬅️ Previous Step](./005-Creating-Partitions.md) | [🏠 Index](./000-Index.md) | [Next Step ➡️](./007-Creating-Dirs.md)
-
-*Built with ❤️ and source code by the ScratchOS Team.*

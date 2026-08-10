@@ -1,13 +1,13 @@
-# 084-OpenSSL
+# 084: OpenSSL
 
-## Purpose
+## Overview
 The OpenSSL package contains management tools and libraries relating to cryptography. These are useful for providing cryptography functions to other packages, such as the Linux kernel.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for OpenSSL-3.6.1 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf openssl-3.6.1.tar.gz
@@ -33,9 +33,7 @@ The OpenSSL package contains management tools and libraries relating to cryptogr
    cp -vfr doc/* /usr/share/doc/openssl-3.6.1
    ```
 
-## Expected Outcome
+## Verification
 The `openssl` binary and its shared libraries are installed.
 
 [⬅️ Previous Step](083-Automake.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](085-Kmod.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 066-Pkgconf
+# 066: Pkgconf
 
-## Purpose
+## Overview
 The Pkgconf package provides a tool for managing compile and link flags for libraries. It is a modern replacement for `pkg-config`.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Pkgconf-2.5.1 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf pkgconf-2.5.1.tar.xz
@@ -27,9 +27,7 @@ The Pkgconf package provides a tool for managing compile and link flags for libr
    ln -sv pkgconf.1 /usr/share/man/man1/pkg-config.1
    ```
 
-## Expected Outcome
+## Verification
 The `pkgconf` and `pkg-config` utilities are installed.
 
 [⬅️ Previous Step](065-GCC-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](067-Ncurses-Native.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 054-Expect
+# 054: Expect
 
-## Purpose
+## Overview
 The Expect package contains a tool for automating interactive applications such as telnet, ftp, passwd, fsck, rlogin, tip, etc.
 
-## Prerequisites
+## Before You Begin
 - Tcl must be installed.
 - Sources for Expect-5.45.4 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf expect5.45.4.tar.gz
@@ -28,9 +28,7 @@ The Expect package contains a tool for automating interactive applications such 
    ln -svf expect5.45.4/libexpect5.45.4.so /usr/lib
    ```
 
-## Expected Outcome
+## Verification
 The `expect` binary and its shared library are installed.
 
 [⬅️ Previous Step](053-Tcl.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](055-DejaGNU.md)
-
-Built with ❤️ for ScratchOS.

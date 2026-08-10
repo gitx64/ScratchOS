@@ -1,12 +1,12 @@
-# 124-Inputrc
+# 124: Inputrc
 
-## Purpose
+## Overview
 The `/etc/inputrc` file is the configuration file for the Readline library, which provides the command-line editing and history functions for Bash and other programs.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/inputrc` file:
    ```bash
    cat > /etc/inputrc << "EOF"
@@ -40,9 +40,7 @@ The `/etc/inputrc` file is the configuration file for the Readline library, whic
    EOF
    ```
 
-## Expected Outcome
+## Verification
 The Readline library is configured for optimal command-line behavior.
 
 [⬅️ Previous Step](123-System-Locale.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](125-Shells-File.md)
-
-Built with ❤️ for ScratchOS.

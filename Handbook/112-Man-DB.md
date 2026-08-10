@@ -1,13 +1,13 @@
-# 112-Man-DB
+# 112: Man-DB
 
-## Purpose
+## Overview
 The Man-DB package contains utilities for finding and viewing manual pages.
 
-## Prerequisites
+## Before You Begin
 - Libpipeline and GDBM must be installed.
 - Sources for Man-DB-2.13.1 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf man-db-2.13.1.tar.xz
@@ -32,9 +32,7 @@ The Man-DB package contains utilities for finding and viewing manual pages.
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `man` utility and its related database tools are installed.
 
 [⬅️ Previous Step](111-D-Bus.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](113-Procps.md)
-
-Built with ❤️ for ScratchOS.

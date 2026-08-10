@@ -1,13 +1,13 @@
-# 126-Fstab
+# 126: Fstab
 
-## Purpose
+## Overview
 The `/etc/fstab` file contains information about where and how the system's filesystems should be mounted.
 
-## Prerequisites
+## Before You Begin
 - You must know the device name of your ScratchOS partition (e.g., `/dev/sdb1`).
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/fstab` file (replace `/dev/sdb1` with your actual partition):
    ```bash
    cat > /etc/fstab << "EOF"
@@ -27,9 +27,7 @@ The `/etc/fstab` file contains information about where and how the system's file
    EOF
    ```
 
-## Expected Outcome
+## Verification
 The filesystem table is configured, allowing the system to mount its partitions correctly at boot.
 
 [⬅️ Previous Step](125-Shells-File.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](127-Linux-Kernel.md)
-
-Built with ❤️ for ScratchOS.

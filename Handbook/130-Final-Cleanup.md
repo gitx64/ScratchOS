@@ -1,13 +1,13 @@
-# 130-Final-Cleanup
+# 130: Final-Cleanup
 
-## Purpose
+## Overview
 The final cleanup involves removing the build artifacts and preparing the system for its first real boot.
 
-## Prerequisites
+## Before You Begin
 - All configuration and bootloader setup must be complete.
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Exit the chroot environment:
    ```bash
    logout
@@ -25,9 +25,7 @@ The final cleanup involves removing the build artifacts and preparing the system
    umount -v $SOS
    ```
 
-## Expected Outcome
+## Verification
 The system is cleanly unmounted and ready to be booted.
 
 [⬅️ Previous Step](129-Release-File.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](131-Conclusion.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 117-Cleanup
+# 117: Cleanup
 
-## Purpose
+## Overview
 This step involves cleaning up the system by removing temporary files and libraries that were only needed during the build process.
 
-## Prerequisites
+## Before You Begin
 - Stripping must be completed.
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Remove temporary libraries:
    ```bash
    rm -rf /usr/lib/lib{bfd,ctf,ctf-nobfd,opcodes,sframe}.a
@@ -20,9 +20,7 @@ This step involves cleaning up the system by removing temporary files and librar
    find /usr/share/man -name "*.old" -delete
    ```
 
-## Expected Outcome
+## Verification
 The system is clean and ready for final configuration.
 
 [⬅️ Previous Step](116-Stripping.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](118-General-Network.md)
-
-Built with ❤️ for ScratchOS.

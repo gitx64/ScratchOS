@@ -1,13 +1,13 @@
-# 043-Glibc-Native
+# 043: Glibc-Native
 
-## Purpose
+## Overview
 This is the final, native installation of the GNU C Library. It provides the core C routines used by all programs in ScratchOS.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Glibc-2.43 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf glibc-2.43.tar.xz
@@ -44,9 +44,7 @@ This is the final, native installation of the GNU C Library. It provides the cor
    make localedata/install-locales
    ```
 
-## Expected Outcome
+## Verification
 The native C library and standard locales are installed.
 
 [⬅️ Previous Step](042-Iana-Etc.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](044-Zlib.md)
-
-Built with ❤️ for ScratchOS.

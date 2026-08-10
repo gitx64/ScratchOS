@@ -1,13 +1,13 @@
-# 057-GMP-Native
+# 057: GMP-Native
 
-## Purpose
+## Overview
 The GMP package contains math libraries that provide arbitrary precision arithmetic.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for GMP-6.3.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf gmp-6.3.0.tar.xz
@@ -28,9 +28,7 @@ The GMP package contains math libraries that provide arbitrary precision arithme
    make install-html
    ```
 
-## Expected Outcome
+## Verification
 The native GMP library is installed.
 
 [⬅️ Previous Step](056-Binutils-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](058-MPFR-Native.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 104-Patch-Native
+# 104: Patch-Native
 
-## Purpose
+## Overview
 The Patch package contains a program for modifying or creating files by applying a "patch" file. This is the final, native installation.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Patch-2.8 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf patch-2.8.tar.xz
@@ -23,9 +23,7 @@ The Patch package contains a program for modifying or creating files by applying
    make install
    ```
 
-## Expected Outcome
+## Verification
 The native `patch` binary is installed in `/usr/bin`.
 
 [⬅️ Previous Step](103-Make-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](105-Tar-Native.md)
-
-Built with ❤️ for ScratchOS.

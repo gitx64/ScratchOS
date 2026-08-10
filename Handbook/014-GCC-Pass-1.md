@@ -1,13 +1,13 @@
-# 014-GCC-Pass-1
+# 014: GCC-Pass-1
 
-## Purpose
+## Overview
 The GCC package contains the GNU compiler collection. In this first pass, we build a cross-compiler that uses the cross-linker from Binutils (built in the previous step).
 
-## Prerequisites
+## Before You Begin
 - Binutils (Pass 1) must be installed in `$SOS/tools`.
 - Sources for GCC-15.2.0, GMP, MPFR, and MPC must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract GCC sources and move dependencies into the source tree:
    ```bash
    tar -xf gcc-15.2.0.tar.xz
@@ -32,7 +32,7 @@ The GCC package contains the GNU compiler collection. In this first pass, we bui
    ../configure                  \
     --target=$SOS_TARGET         \
     --prefix=$SOS/tools          \
-    --with-glibc-version=2.41    \
+    --with-glibc-version=2.43    \
     --with-sysroot=$SOS          \
     --with-newlib                \
     --without-headers            \
@@ -56,9 +56,7 @@ The GCC package contains the GNU compiler collection. In this first pass, we bui
    make install
    ```
 
-## Expected Outcome
+## Verification
 The GCC cross-compiler is installed in `$SOS/tools`.
 
 [⬅️ Previous Step](013-Binutils-Pass-1.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](015-Linux-API-Headers.md)
-
-Built with ❤️ for ScratchOS.

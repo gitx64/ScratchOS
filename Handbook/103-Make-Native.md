@@ -1,13 +1,13 @@
-# 103-Make-Native
+# 103: Make-Native
 
-## Purpose
+## Overview
 The Make package contains a program for controlling the generation of executables and other non-source files of a program from the program's source files. This is the final, native installation.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Make-4.4.1 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf make-4.4.1.tar.gz
@@ -23,9 +23,7 @@ The Make package contains a program for controlling the generation of executable
    make install
    ```
 
-## Expected Outcome
+## Verification
 The native `make` binary is installed in `/usr/bin`.
 
 [⬅️ Previous Step](102-Libpipeline.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](104-Patch-Native.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 073-Bash-Native
+# 073: Bash-Native
 
-## Purpose
+## Overview
 The Bash package contains the Bourne-Again SHell. This is the final, native build of our primary command shell.
 
-## Prerequisites
+## Before You Begin
 - Ncurses and Readline must be installed.
 - Sources for Bash-5.3 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf bash-5.3.tar.gz
@@ -34,9 +34,7 @@ The Bash package contains the Bourne-Again SHell. This is the final, native buil
    exec /usr/bin/bash --login
    ```
 
-## Expected Outcome
+## Verification
 The native Bash shell is installed and becomes the active shell.
 
 [⬅️ Previous Step](072-Grep-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](074-Libtool.md)
-
-Built with ❤️ for ScratchOS.

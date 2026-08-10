@@ -1,13 +1,13 @@
-# 067-Ncurses-Native
+# 067: Ncurses-Native
 
-## Purpose
+## Overview
 The Ncurses package provides a terminal-independent way of writing and displaying text on a terminal screen. This is the final, native installation.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Ncurses-6.6 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf ncurses-6.6.tar.gz
@@ -36,9 +36,7 @@ The Ncurses package provides a terminal-independent way of writing and displayin
    ln -sfv libncursesw.so /usr/lib/libcurses.so
    ```
 
-## Expected Outcome
+## Verification
 The native Ncurses libraries and terminfo database are installed.
 
 [⬅️ Previous Step](066-Pkgconf.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](068-Sed-Native.md)
-
-Built with ❤️ for ScratchOS.

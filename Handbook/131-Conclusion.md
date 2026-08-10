@@ -1,19 +1,17 @@
-# 131-Conclusion
+# 131: Conclusion
 
-## Purpose
-Congratulations! You have successfully built ScratchOS 13.0 (systemd) from scratch.
+## Overview
+Congratulations! You have successfully built ScratchOS 13.0 from source, all the way from a bare host system to a working distribution.
 
-## Prerequisites
-- You must have followed all the steps in this handbook.
+## Before You Begin
+- You must have followed every chapter in this handbook, in order.
 
-## Step-by-Step Procedure
-Now that the system is built and unmounted, you can reboot your machine and select "ScratchOS" from the GRUB menu.
+## Procedure
+The system is built and the partition is unmounted, so the only step left is to reboot and select **ScratchOS** from the GRUB menu.
 
-If everything went correctly, you will be greeted with a login prompt. You can log in as `root` (you will need to set a password during the first boot or in the chroot environment before finishing).
+If everything went correctly, the system will boot to a login prompt. Log in as `root` using the password you set during the Shadow step (or in the chroot before finishing).
 
-## Expected Outcome
-A bootable, functional Linux distribution that you built yourself.
+## Verification
+You now have a bootable, functional Linux distribution that you built entirely yourself — kernel, libraries, and all.
 
-[⬅️ Previous Step](130-Final-Cleanup.md) | [🏠 Index](000-Index.md) | [Next Step ➡️] (End of Handbook)
-
-Built with ❤️ for ScratchOS by Gemini CLI.
+[⬅️ Previous Step](130-Final-Cleanup.md) | [🏠 Index](000-Index.md) | End of Handbook

@@ -1,13 +1,13 @@
-# 105-Tar-Native
+# 105: Tar-Native
 
-## Purpose
+## Overview
 The Tar package provides the ability to create archives and manipulate existing archives. This is the final, native installation.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Tar-1.35 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf tar-1.35.tar.xz
@@ -25,9 +25,7 @@ The Tar package provides the ability to create archives and manipulate existing 
    make -C doc install-html docdir=/usr/share/doc/tar-1.35
    ```
 
-## Expected Outcome
+## Verification
 The native `tar` binary and documentation are installed.
 
 [⬅️ Previous Step](104-Patch-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](106-Texinfo.md)
-
-Built with ❤️ for ScratchOS.

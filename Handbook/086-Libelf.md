@@ -1,13 +1,13 @@
-# 086-Libelf
+# 086: Libelf
 
-## Purpose
+## Overview
 The Elfutils package contains a set of utilities and libraries for handling ELF files (Executable and Linkable Format). In this step, we primarily install the `libelf` library.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Elfutils-0.194 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf elfutils-0.194.tar.bz2
@@ -27,9 +27,7 @@ The Elfutils package contains a set of utilities and libraries for handling ELF 
    rm /usr/lib/libelf.a
    ```
 
-## Expected Outcome
+## Verification
 The `libelf` library is installed in `/usr/lib`.
 
 [⬅️ Previous Step](085-Kmod.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](087-Libffi.md)
-
-Built with ❤️ for ScratchOS.

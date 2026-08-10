@@ -1,13 +1,13 @@
-# 055-DejaGNU
+# 055: DejaGNU
 
-## Purpose
+## Overview
 The DejaGNU package contains a framework for testing other programs. Its purpose is to provide a single front end for all tests.
 
-## Prerequisites
+## Before You Begin
 - Expect must be installed.
 - Sources for DejaGNU-1.6.3 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf dejagnu-1.6.3.tar.gz
@@ -26,9 +26,7 @@ The DejaGNU package contains a framework for testing other programs. Its purpose
    install -v -m644   doc/dejagnu.{html,txt} /usr/share/doc/dejagnu-1.6.3
    ```
 
-## Expected Outcome
+## Verification
 The DejaGNU testing framework is installed.
 
 [⬅️ Previous Step](054-Expect.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](056-Binutils-Native.md)
-
-Built with ❤️ for ScratchOS.

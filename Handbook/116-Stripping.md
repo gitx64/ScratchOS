@@ -1,13 +1,13 @@
-# 116-Stripping
+# 116: Stripping
 
-## Purpose
-The purpose of stripping is to remove debugging symbols from binaries and libraries. This significantly reduces the size of the system without affecting its functionality.
+## Overview
+Stripping removes debugging symbols from binaries and libraries. This significantly reduces the size of the system without affecting its functionality.
 
-## Prerequisites
+## Before You Begin
 - All native base system packages must be installed.
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Save some space by removing static libraries that are no longer needed:
    ```bash
    rm -rf /tmp/*
@@ -24,9 +24,7 @@ The purpose of stripping is to remove debugging symbols from binaries and librar
       -exec strip --strip-unneeded {} ';'
    ```
 
-## Expected Outcome
+## Verification
 The system's footprint is reduced, and binaries are optimized for production use.
 
 [⬅️ Previous Step](115-E2fsprogs.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](117-Cleanup.md)
-
-Built with ❤️ for ScratchOS.

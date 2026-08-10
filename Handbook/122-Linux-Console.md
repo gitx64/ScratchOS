@@ -1,12 +1,12 @@
-# 122-Linux-Console
+# 122: Linux-Console
 
-## Purpose
+## Overview
 This chapter explains how to configure the Linux console, including the keyboard layout and console font.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/vconsole.conf` file:
    ```bash
    cat > /etc/vconsole.conf << "EOF"
@@ -15,9 +15,7 @@ This chapter explains how to configure the Linux console, including the keyboard
    EOF
    ```
 
-## Expected Outcome
+## Verification
 The console is configured with the desired keyboard layout and font.
 
 [⬅️ Previous Step](121-System-Clock.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](123-System-Locale.md)
-
-Built with ❤️ for ScratchOS.

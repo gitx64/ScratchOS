@@ -1,43 +1,50 @@
-# 049-Readline
+# 049: Readline
 
-## Purpose
+## Overview
 The Readline package is a set of libraries that offer command-line editing and history capabilities.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Readline-8.3 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf readline-8.3.tar.gz
    cd readline-8.3
    ```
-2. Apply patches if needed:
+2. Reinstalling Readline will move the old libraries to `<libraryname>.old`. In some cases this can trigger a linking bug in `ldconfig`, so prevent it with these two seds:
    ```bash
-   patch -Np1 -i ../readline-8.3-upstream_fix-1.patch
+   sed -i '/MV.*old/d' Makefile.in
+   sed -i '/{OLDSUFF}/c:' support/shlib-install
    ```
-3. Prepare for compilation:
+3. Prevent hard-coded library search paths (rpath) from being baked into the shared libraries:
    ```bash
-   sed -i '/rn-old/d' Makefile.in
-   sed -i '/RL_LIBRARY_VERSION/s/8.2/8.3/' shlib/Makefile.in
+   sed -i 's/-Wl,-rpath,[^ ]*//' support/shobj-conf
    ```
-4. Configure for the system:
+4. Apply a fix reported upstream for this exact release:
+   ```bash
+   sed -e '270a\
+   else\
+   chars_avail = 1;' \
+       -e '288i\ result = -1;' \
+       -i.orig input.c
+   ```
+5. Configure for the system:
    ```bash
    ./configure --prefix=/usr    \
                --disable-static \
-               --with-shared-termcap-library \
+               --with-curses    \
                --docdir=/usr/share/doc/readline-8.3
    ```
-5. Build and install:
+   The `--with-curses` option tells Readline to find the termcap functions in the curses library instead of a separate termcap library, which produces the correct `readline.pc` file.
+6. Build and install:
    ```bash
    make SHLIB_LIBS="-lncursesw"
    make SHLIB_LIBS="-lncursesw" install
    ```
 
-## Expected Outcome
-The Readline library is installed in `/usr/lib`.
+## Verification
+The Readline library is installed in `/usr/lib`, and `/usr/include/readline` contains the headers.
 
 [⬅️ Previous Step](048-File-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](050-M4-Native.md)
-
-Built with ❤️ for ScratchOS.

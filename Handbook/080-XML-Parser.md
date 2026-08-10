@@ -1,13 +1,13 @@
-# 080-XML-Parser
+# 080: XML-Parser
 
-## Purpose
+## Overview
 The XML::Parser module is a Perl interface to James Clark's XML parser, Expat.
 
-## Prerequisites
+## Before You Begin
 - Perl and Expat must be installed.
 - Sources for XML-Parser-2.47 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf XML-Parser-2.47.tar.gz
@@ -20,9 +20,7 @@ The XML::Parser module is a Perl interface to James Clark's XML parser, Expat.
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `XML::Parser` Perl module is installed.
 
 [⬅️ Previous Step](079-Perl.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](081-Intltool.md)
-
-Built with ❤️ for ScratchOS.

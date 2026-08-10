@@ -1,13 +1,13 @@
-# 074-Libtool
+# 074: Libtool
 
-## Purpose
+## Overview
 The Libtool package contains the GNU generic library support script. It wraps the complexity of using shared libraries in a consistent, portable interface.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Libtool-2.5.4 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf libtool-2.5.4.tar.xz
@@ -27,9 +27,7 @@ The Libtool package contains the GNU generic library support script. It wraps th
    rm -fv /usr/lib/libltdl.a
    ```
 
-## Expected Outcome
+## Verification
 The `libtool` script and `ltdl` library are installed.
 
 [⬅️ Previous Step](073-Bash-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](075-GDBM.md)
-
-Built with ❤️ for ScratchOS.

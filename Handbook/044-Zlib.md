@@ -1,13 +1,13 @@
-# 044-Zlib
+# 044: Zlib
 
-## Purpose
+## Overview
 The Zlib package contains compression and decompression routines used by many programs.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Zlib-1.3.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf zlib-1.3.2.tar.gz
@@ -23,9 +23,7 @@ The Zlib package contains compression and decompression routines used by many pr
    make install
    ```
 
-## Expected Outcome
+## Verification
 The Zlib library is installed in `/usr/lib`.
 
 [⬅️ Previous Step](043-Glibc-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](045-Bzip2.md)
-
-Built with ❤️ for ScratchOS.

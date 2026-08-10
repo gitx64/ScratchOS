@@ -1,17 +1,17 @@
-# 100-IPRoute2
+# 100: IPRoute2
 
-## Purpose
+## Overview
 The IPRoute2 package contains programs for basic and advanced IPv4 and IPv6 networking.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
-- Sources for IPRoute2-6.13.0 must be available.
+- Sources for IPRoute2-6.18.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
-   tar -xf iproute2-6.13.0.tar.xz
-   cd iproute2-6.13.0
+   tar -xf iproute2-6.18.0.tar.xz
+   cd iproute2-6.18.0
    ```
 2. Disable the installation of `arpd` and prevent the compilation of some components that are not needed:
    ```bash
@@ -25,13 +25,11 @@ The IPRoute2 package contains programs for basic and advanced IPv4 and IPv6 netw
    ```
 4. Install the documentation:
    ```bash
-   mkdir -pv /usr/share/doc/iproute2-6.13.0
-   cp -v COPYING README* /usr/share/doc/iproute2-6.13.0
+   mkdir -pv /usr/share/doc/iproute2-6.18.0
+   cp -v COPYING README* /usr/share/doc/iproute2-6.18.0
    ```
 
-## Expected Outcome
+## Verification
 The networking utilities such as `ip` and `ss` are installed.
 
 [⬅️ Previous Step](099-Gzip-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](101-Kbd.md)
-
-Built with ❤️ for ScratchOS.

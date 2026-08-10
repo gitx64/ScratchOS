@@ -1,13 +1,13 @@
-# 034-GCC-Pass-2
+# 034: GCC-Pass-2
 
-## Purpose
+## Overview
 The GCC package contains the GNU compiler collection. This second pass builds a compiler that will be used inside the chroot environment to build the final system.
 
-## Prerequisites
+## Before You Begin
 - The cross-toolchain and Glibc must be installed.
 - Sources for GCC-15.2.0, GMP, MPFR, and MPC must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract GCC sources and dependencies:
    ```bash
    tar -xf gcc-15.2.0.tar.xz
@@ -56,9 +56,7 @@ The GCC package contains the GNU compiler collection. This second pass builds a 
    ln -sv gcc $SOS/usr/bin/cc
    ```
 
-## Expected Outcome
+## Verification
 The GCC compiler is installed in `$SOS/usr/bin`.
 
 [⬅️ Previous Step](033-Binutils-Pass-2.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](035-Entering-Chroot.md)
-
-Built with ❤️ for ScratchOS.

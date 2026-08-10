@@ -1,17 +1,17 @@
-# 063-Libxcrypt
+# 063: Libxcrypt
 
-## Purpose
+## Overview
 The Libxcrypt package contains a modern library for one-way hashing of passwords.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
-- Sources for Libxcrypt-4.4.36 must be available.
+- Sources for Libxcrypt-4.5.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
-   tar -xf libxcrypt-4.4.36.tar.xz
-   cd libxcrypt-4.4.36
+   tar -xf libxcrypt-4.5.2.tar.xz
+   cd libxcrypt-4.5.2
    ```
 2. Configure for the system:
    ```bash
@@ -27,9 +27,7 @@ The Libxcrypt package contains a modern library for one-way hashing of passwords
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `libcrypt` shared library is installed in `/usr/lib`.
 
 [⬅️ Previous Step](062-Libcap.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](064-Shadow.md)
-
-Built with ❤️ for ScratchOS.

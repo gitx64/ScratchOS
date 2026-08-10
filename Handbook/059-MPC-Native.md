@@ -1,13 +1,13 @@
-# 059-MPC-Native
+# 059: MPC-Native
 
-## Purpose
+## Overview
 The MPC package contains a C library for the arithmetic of complex numbers with arbitrarily high precision and correct rounding of the result.
 
-## Prerequisites
+## Before You Begin
 - MPFR must be installed.
 - Sources for MPC-1.3.1 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf mpc-1.3.1.tar.gz
@@ -27,9 +27,7 @@ The MPC package contains a C library for the arithmetic of complex numbers with 
    make install-html
    ```
 
-## Expected Outcome
+## Verification
 The native MPC library is installed.
 
 [⬅️ Previous Step](058-MPFR-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](060-Attr.md)
-
-Built with ❤️ for ScratchOS.

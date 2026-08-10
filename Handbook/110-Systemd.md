@@ -1,21 +1,21 @@
-# 110-Systemd
+# 110: Systemd
 
-## Purpose
+## Overview
 The Systemd package contains a system and service manager for Linux. It is the init system for ScratchOS.
 
-## Prerequisites
+## Before You Begin
 - Jinja2, Python, and Libcap must be installed.
-- Sources for Systemd-259.5 must be available.
+- Sources for Systemd-259.1 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
-   tar -xf systemd-259.5.tar.gz
-   cd systemd-259.5
+   tar -xf systemd-259.1.tar.gz
+   cd systemd-259.1
    ```
 2. Apply patches if needed:
    ```bash
-   # patch -Np1 -i ../systemd-259.5-upstream_fixes-1.patch
+   # patch -Np1 -i ../systemd-259.1-upstream_fixes-1.patch
    ```
 3. Create a build directory and configure:
    ```bash
@@ -41,9 +41,7 @@ The Systemd package contains a system and service manager for Linux. It is the i
    systemctl preset-all
    ```
 
-## Expected Outcome
+## Verification
 The `systemd` init system and its related utilities are installed.
 
 [⬅️ Previous Step](109-Jinja2.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](111-D-Bus.md)
-
-Built with ❤️ for ScratchOS.

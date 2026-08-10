@@ -1,13 +1,13 @@
-# 036-Virtual-FS
+# 036: Virtual-FS
 
-## Purpose
+## Overview
 The virtual kernel filesystems are used by the kernel to communicate with the user-space programs. These must be mounted before entering the chroot environment.
 
-## Prerequisites
+## Before You Begin
 - You must be logged in as `root`.
 - The `$SOS` environment variable must be set.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create nodes in `$SOS/dev`:
    ```bash
    mknod -m 600 $SOS/dev/console c 5 1
@@ -33,9 +33,7 @@ The virtual kernel filesystems are used by the kernel to communicate with the us
    fi
    ```
 
-## Expected Outcome
+## Verification
 The virtual kernel filesystems are correctly mounted under `$SOS`.
 
 [⬅️ Previous Step](035-Entering-Chroot.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](037-Creating-Dirs-Final.md)
-
-Built with ❤️ for ScratchOS.

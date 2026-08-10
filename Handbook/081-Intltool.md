@@ -1,13 +1,13 @@
-# 081-Intltool
+# 081: Intltool
 
-## Purpose
+## Overview
 The Intltool package contains a set of scripts for extracting translatable strings from source files.
 
-## Prerequisites
+## Before You Begin
 - Perl and XML::Parser must be installed.
 - Sources for Intltool-0.51.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf intltool-0.51.0.tar.gz
@@ -28,9 +28,7 @@ The Intltool package contains a set of scripts for extracting translatable strin
    install -v -Dm644 doc/I18N-HOWTO /usr/share/doc/intltool-0.51.0/I18N-HOWTO
    ```
 
-## Expected Outcome
+## Verification
 The Intltool scripts are installed.
 
 [⬅️ Previous Step](080-XML-Parser.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](082-Autoconf.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 072-Grep-Native
+# 072: Grep-Native
 
-## Purpose
+## Overview
 The Grep package contains programs for searching through files. This is the final, native installation of the package.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Grep-3.12 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf grep-3.12.tar.xz
@@ -23,9 +23,7 @@ The Grep package contains programs for searching through files. This is the fina
    make install
    ```
 
-## Expected Outcome
+## Verification
 The native `grep` binary is installed in `/usr/bin`.
 
 [⬅️ Previous Step](071-Bison.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](073-Bash-Native.md)
-
-Built with ❤️ for ScratchOS.

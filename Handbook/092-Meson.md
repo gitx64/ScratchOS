@@ -1,13 +1,13 @@
-# 092-Meson
+# 092: Meson
 
-## Purpose
+## Overview
 The Meson build system is an open source build system meant to be both extremely fast and as user-friendly as possible.
 
-## Prerequisites
+## Before You Begin
 - Python and Ninja must be installed.
 - Sources for Meson-1.10.1 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf meson-1.10.1.tar.gz
@@ -24,9 +24,7 @@ The Meson build system is an open source build system meant to be both extremely
    install -vDm644 man/mesontest.1 /usr/share/man/man1/mesontest.1
    ```
 
-## Expected Outcome
+## Verification
 The `meson` utility and its manual pages are installed.
 
 [⬅️ Previous Step](091-Ninja.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](093-Coreutils-Native.md)
-
-Built with ❤️ for ScratchOS.

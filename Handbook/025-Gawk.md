@@ -1,13 +1,13 @@
-# 025-Gawk
+# 025: Gawk
 
-## Purpose
+## Overview
 The Gawk package contains programs for manipulating text files.
 
-## Prerequisites
+## Before You Begin
 - The cross-toolchain must be installed.
 - Sources for Gawk-5.3.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf gawk-5.3.2.tar.xz
@@ -29,9 +29,7 @@ The Gawk package contains programs for manipulating text files.
    make DESTDIR=$SOS install
    ```
 
-## Expected Outcome
+## Verification
 The `gawk` binary is installed in `$SOS/usr/bin`.
 
 [⬅️ Previous Step](024-Findutils.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](026-Grep.md)
-
-Built with ❤️ for ScratchOS.

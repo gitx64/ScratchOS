@@ -1,14 +1,14 @@
 # 004: Downloading Source Packages
 
-## Purpose
+## Overview
 Before building **ScratchOS (SOS)**, you must download all the required source code for the packages that will make up your operating system. This centralizes the build dependencies and ensures you have all the necessary components for a successful compilation.
 
-## Prerequisites
+## Before You Begin
 - Internet access on your host machine.
 - Sufficient disk space (at least 5-10 GB for source tarballs).
 - `$SOS` variable exported.
 
-## Step-by-Step Procedure
+## Procedure
 1.  **Create the Sources Directory:**
     First, create a directory to store the downloaded packages. We will use `$SOS/sources`.
     ```bash
@@ -24,18 +24,16 @@ Before building **ScratchOS (SOS)**, you must download all the required source c
     - **GCC (15.2.0):** [Download](https://ftpmirror.gnu.org/gcc/gcc-15.2.0/gcc-15.2.0.tar.xz)
     - **Glibc (2.43):** [Download](https://ftpmirror.gnu.org/glibc/glibc-2.43.tar.xz)
     - **Linux Kernel (6.18.10):** [Download](https://www.kernel.org/pub/linux/kernel/v6.x/linux-6.18.10.tar.xz)
-    - **Systemd (259.5):** [Download](https://github.com/systemd/systemd-stable/archive/v259.5/systemd-259.5.tar.gz)
+    - **Systemd (259.1):** [Download](https://github.com/systemd/systemd/archive/v259.1/systemd-259.1.tar.gz)
     - **Vim (9.2.0078):** [Download](https://github.com/vim/vim/archive/v9.2.0078/vim-9.2.0078.tar.gz)
     
-    *Note: For a full list of over 50 packages, refer to the official [SOS Package List](https://github.com/gitx64/ScratchOS/blob/main/Handbook/Build%20packages.md).*
+    *Note: For a full list of over 50 packages, refer to the official [SOS Package List](./Build-Packages.md).*
 
 3.  **Verify MD5 Sums:**
     Ensure the integrity of the downloaded packages by verifying their MD5 sums against the provided values.
 
-## Expected Outcome
+## Verification
 The `$SOS/sources` directory is populated with all the necessary tarballs and source code needed for the **SOS** build process.
 
 ---
 [⬅️ Previous Step](./003-Required-Packages.md) | [🏠 Index](./000-Index.md) | [Next Step ➡️](./005-Creating-Partitions.md)
-
-*Built with ❤️ and source code by the ScratchOS Team.*

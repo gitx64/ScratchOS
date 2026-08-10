@@ -1,12 +1,12 @@
-# 118-General-Network
+# 118: General-Network
 
-## Purpose
+## Overview
 This chapter explains how to configure basic networking for ScratchOS, including setting the hostname and configuring network interfaces.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/hostname` file:
    ```bash
    echo "scratchos" > /etc/hostname
@@ -28,9 +28,7 @@ This chapter explains how to configure basic networking for ScratchOS, including
    ln -sfv /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
    ```
 
-## Expected Outcome
+## Verification
 The basic network configuration is in place.
 
 [⬅️ Previous Step](117-Cleanup.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](119-Hosts-File.md)
-
-Built with ❤️ for ScratchOS.

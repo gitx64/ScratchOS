@@ -1,14 +1,14 @@
-# 016-Glibc
+# 016: Glibc
 
-## Purpose
+## Overview
 The Glibc package contains the main C library. This library provides the fundamental routines for making system calls and other basic functions such as memory allocation and input/output.
 
-## Prerequisites
+## Before You Begin
 - Binutils (Pass 1) and GCC (Pass 1) must be installed.
 - Linux API Headers must be installed in `$SOS/usr/include`.
 - Sources for Glibc-2.43 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf glibc-2.43.tar.xz
@@ -47,9 +47,7 @@ The Glibc package contains the main C library. This library provides the fundame
    sed '/RTLDLIST=/s@/usr@@g' -i $SOS/usr/bin/ldd
    ```
 
-## Expected Outcome
+## Verification
 The C library is installed in `$SOS/usr/lib` and `$SOS/usr/bin`.
 
 [⬅️ Previous Step](015-Linux-API-Headers.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](017-Libstdc-Pass-1.md)
-
-Built with ❤️ for ScratchOS.

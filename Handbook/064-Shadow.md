@@ -1,13 +1,13 @@
-# 064-Shadow
+# 064: Shadow
 
-## Purpose
+## Overview
 The Shadow package contains programs for handling passwords in a secure manner.
 
-## Prerequisites
+## Before You Begin
 - Libxcrypt must be installed.
 - Sources for Shadow-4.19.3 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf shadow-4.19.3.tar.xz
@@ -43,9 +43,7 @@ The Shadow package contains programs for handling passwords in a secure manner.
    make -C man install-man
    ```
 
-## Expected Outcome
+## Verification
 The `passwd`, `useradd`, and other security utilities are installed.
 
 [⬅️ Previous Step](063-Libxcrypt.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](065-GCC-Native.md)
-
-Built with ❤️ for ScratchOS.

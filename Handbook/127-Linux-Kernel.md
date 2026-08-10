@@ -1,13 +1,13 @@
-# 127-Linux-Kernel
+# 127: Linux-Kernel
 
-## Purpose
+## Overview
 The Linux kernel is the core of the operating system. It manages hardware resources and provides an interface for applications.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Linux-6.18.10 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf linux-6.18.10.tar.xz
@@ -36,9 +36,7 @@ The Linux kernel is the core of the operating system. It manages hardware resour
    cp -iv .config /boot/config-6.18.10
    ```
 
-## Expected Outcome
+## Verification
 The Linux kernel image and its modules are installed.
 
 [⬅️ Previous Step](126-Fstab.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](128-GRUB-Setup.md)
-
-Built with ❤️ for ScratchOS.

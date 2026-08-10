@@ -1,13 +1,13 @@
-# 115-E2fsprogs
+# 115: E2fsprogs
 
-## Purpose
+## Overview
 The E2fsprogs package contains utilities for handling the `ext2`, `ext3`, and `ext4` filesystems. These are the primary filesystem types supported by ScratchOS.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for E2fsprogs-1.47.3 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf e2fsprogs-1.47.3.tar.gz
@@ -38,9 +38,7 @@ The E2fsprogs package contains utilities for handling the `ext2`, `ext3`, and `e
    install-info --dir-file=/usr/share/info/dir /usr/share/info/libext2fs.info
    ```
 
-## Expected Outcome
+## Verification
 The filesystem utilities and libraries are installed.
 
 [⬅️ Previous Step](114-Util-linux.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](116-Stripping.md)
-
-Built with ❤️ for ScratchOS.

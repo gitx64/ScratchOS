@@ -1,12 +1,12 @@
-# 039-Essential-Files
+# 039: Essential-Files
 
-## Purpose
+## Overview
 This chapter explains how to create essential system configuration files, such as `/etc/passwd`, `/etc/group`, and `/etc/hosts`.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create the `/etc/passwd` file:
    ```bash
    cat > /etc/passwd << "EOF"
@@ -73,9 +73,7 @@ This chapter explains how to create essential system configuration files, such a
    chmod -v 600  /var/log/btmp
    ```
 
-## Expected Outcome
+## Verification
 The initial system configuration files and log files are in place.
 
 [⬅️ Previous Step](038-Essential-Symlinks.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](040-Base-System-Intro.md)
-
-Built with ❤️ for ScratchOS.

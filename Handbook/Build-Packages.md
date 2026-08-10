@@ -1,4 +1,6 @@
-Download or otherwise obtain the following packages:
+# Package Downloads
+
+Download or otherwise obtain the following packages before you start. All versions, download locations, and MD5 sums below were verified at the time of writing. Always check the checksum of each file after downloading.
 
 ## Acl (2.3.2) - 363 KB:
 
@@ -69,6 +71,14 @@ MD5 sum: `c28f119f405a2304ff0a7ccdcc629713`
 Download: [https://www.sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz](https://www.sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz)
 
 MD5 sum: `67e051268d0c475ea773822f7500d0e5`
+
+## Check (0.15.2) - 761 KB:
+
+Home page: [https://github.com/libcheck/check](https://github.com/libcheck/check)
+
+Download: [https://github.com/libcheck/check/releases/download/0.15.2/check-0.15.2.tar.gz](https://github.com/libcheck/check/releases/download/0.15.2/check-0.15.2.tar.gz)
+
+MD5 sum: `50fcafcecde5a380415b12e9c574e0b2`
 
 ## Coreutils (9.10) - 6,356 KB:
 
@@ -161,6 +171,7 @@ MD5 sum: `2882e3179748cc9f9c23ec593d6adc8d`
 ## Flit-core (3.12.0) - 53 KB:
 
 Home page: [https://pypi.org/project/flit-core/](https://pypi.org/project/flit-core/)
+
 Download: [https://pypi.org/packages/source/f/flit-core/flit_core-3.12.0.tar.gz](https://pypi.org/packages/source/f/flit-core/flit_core-3.12.0.tar.gz)
 
 MD5 sum: `c538415c1f27bd69cbbbf3cdd5135d39`
@@ -204,6 +215,158 @@ Home page: [https://www.gnu.org/software/libc/](https://www.gnu.org/software/lib
 Download: [https://ftpmirror.gnu.org/glibc/glibc-2.43.tar.xz](https://ftpmirror.gnu.org/glibc/glibc-2.43.tar.xz)
 
 MD5 sum: `7ec2588300b299215a65aec7e6afa04f`
+
+## GMP (6.3.0) - 2,046 KB:
+
+Home page: [https://www.gnu.org/software/gmp/](https://www.gnu.org/software/gmp/)
+
+Download: [https://ftpmirror.gnu.org/gmp/gmp-6.3.0.tar.xz](https://ftpmirror.gnu.org/gmp/gmp-6.3.0.tar.xz)
+
+MD5 sum: `956dc04e864001a9c22429f761f2c283`
+
+## Gperf (3.3) - 1,789 KB:
+
+Home page: [https://www.gnu.org/software/gperf/](https://www.gnu.org/software/gperf/)
+
+Download: [https://ftpmirror.gnu.org/gperf/gperf-3.3.tar.gz](https://ftpmirror.gnu.org/gperf/gperf-3.3.tar.gz)
+
+MD5 sum: `31753b021ea78a21f154bf9eecb8b079`
+
+## Grep (3.12) - 1,874 KB:
+
+Home page: [https://www.gnu.org/software/grep/](https://www.gnu.org/software/grep/)
+
+Download: [https://ftpmirror.gnu.org/grep/grep-3.12.tar.xz](https://ftpmirror.gnu.org/grep/grep-3.12.tar.xz)
+
+MD5 sum: `5d9301ed9d209c4a88c8d3a6fd08b9ac`
+
+## Groff (1.23.0) - 7,259 KB:
+
+Home page: [https://www.gnu.org/software/groff/](https://www.gnu.org/software/groff/)
+
+Download: [https://ftpmirror.gnu.org/groff/groff-1.23.0.tar.gz](https://ftpmirror.gnu.org/groff/groff-1.23.0.tar.gz)
+
+MD5 sum: `5e4f40315a22bb8a158748e7d5094c7d`
+
+## GRUB (2.14) - 7,545 KB:
+
+Home page: [https://www.gnu.org/software/grub/](https://www.gnu.org/software/grub/)
+
+Download: [https://ftpmirror.gnu.org/grub/grub-2.14.tar.xz](https://ftpmirror.gnu.org/grub/grub-2.14.tar.xz)
+
+MD5 sum: `383f9effad01c235d2535357ff717543`
+
+## Gzip (1.14) - 865 KB:
+
+Home page: [https://www.gnu.org/software/gzip/](https://www.gnu.org/software/gzip/)
+
+Download: [https://ftpmirror.gnu.org/gzip/gzip-1.14.tar.xz](https://ftpmirror.gnu.org/gzip/gzip-1.14.tar.xz)
+
+MD5 sum: `4bf5a10f287501ee8e8ebe00ef62b2c2`
+
+## Iana-Etc (20260202) - 594 KB:
+
+Home page: [https://www.iana.org/protocols](https://www.iana.org/protocols)
+
+Download: [https://github.com/Mic92/iana-etc/releases/download/20260202/iana-etc-20260202.tar.gz](https://github.com/Mic92/iana-etc/releases/download/20260202/iana-etc-20260202.tar.gz)
+
+MD5 sum: `fe91258a0760912f61f1d6b200a1d885`
+
+## Inetutils (2.7) - 3,084 KB:
+
+Home page: [https://www.gnu.org/software/inetutils/](https://www.gnu.org/software/inetutils/)
+
+Download: [https://ftpmirror.gnu.org/inetutils/inetutils-2.7.tar.gz](https://ftpmirror.gnu.org/inetutils/inetutils-2.7.tar.gz)
+
+MD5 sum: `eed294e7b170cbbb0ff86493ef4c1273`
+
+## Intltool (0.51.0) - 159 KB:
+
+Home page: [https://freedesktop.org/wiki/Software/intltool](https://freedesktop.org/wiki/Software/intltool)
+
+Download: [https://launchpad.net/intltool/trunk/0.51.0/+download/intltool-0.51.0.tar.gz](https://launchpad.net/intltool/trunk/0.51.0/+download/intltool-0.51.0.tar.gz)
+
+MD5 sum: `12e517cac2b57a0121cda351570f1e63`
+
+## IPRoute2 (6.18.0) - 924 KB:
+
+Home page: [https://www.kernel.org/pub/linux/utils/net/iproute2/](https://www.kernel.org/pub/linux/utils/net/iproute2/)
+
+Download: [https://www.kernel.org/pub/linux/utils/net/iproute2/iproute2-6.18.0.tar.xz](https://www.kernel.org/pub/linux/utils/net/iproute2/iproute2-6.18.0.tar.xz)
+
+MD5 sum: `9e3f70620db43fe0ecab29b36a47914d`
+
+## Jinja2 (3.1.6) - 240 KB:
+
+Home page: [https://jinja.palletsprojects.com/en/3.1.x/](https://jinja.palletsprojects.com/en/3.1.x/)
+
+Download: [https://pypi.org/packages/source/J/Jinja2/jinja2-3.1.6.tar.gz](https://pypi.org/packages/source/J/Jinja2/jinja2-3.1.6.tar.gz)
+
+MD5 sum: `66d4c25ff43d1deaf9637ccda523dec8`
+
+## Kbd (2.9.0) - 1,492 KB:
+
+Home page: [https://kbd-project.org/](https://kbd-project.org/)
+
+Download: [https://www.kernel.org/pub/linux/utils/kbd/kbd-2.9.0.tar.xz](https://www.kernel.org/pub/linux/utils/kbd/kbd-2.9.0.tar.xz)
+
+MD5 sum: `7be7c6f658f5fb9512e2c490349a8eeb`
+
+## Kmod (34.2) - 434 KB:
+
+Home page: [https://github.com/kmod-project/kmod](https://github.com/kmod-project/kmod)
+
+Download: [https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.2.tar.xz](https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.2.tar.xz)
+
+MD5 sum: `36f2cc483745e81ede3406fa55e1065a`
+
+## Libcap (2.77) - 196 KB:
+
+Home page: [https://sites.google.com/site/fullycapable/](https://sites.google.com/site/fullycapable/)
+
+Download: [https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.77.tar.xz](https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.77.tar.xz)
+
+MD5 sum: `58048c92f90ef8513c17fb9c24c2c1bd`
+
+## Libffi (3.5.2) - 1,390 KB:
+
+Home page: [https://sourceware.org/libffi/](https://sourceware.org/libffi/)
+
+Download: [https://github.com/libffi/libffi/releases/download/v3.5.2/libffi-3.5.2.tar.gz](https://github.com/libffi/libffi/releases/download/v3.5.2/libffi-3.5.2.tar.gz)
+
+MD5 sum: `92af9efad4ba398995abf44835c5d9e9`
+
+## Libpipeline (1.5.8) - 1,046 KB:
+
+Home page: [https://libpipeline.nongnu.org/](https://libpipeline.nongnu.org/)
+
+Download: [https://download.savannah.gnu.org/releases/libpipeline/libpipeline-1.5.8.tar.gz](https://download.savannah.gnu.org/releases/libpipeline/libpipeline-1.5.8.tar.gz)
+
+MD5 sum: `17ac6969b2015386bcb5d278a08a40b5`
+
+## Libtool (2.5.4) - 1,033 KB:
+
+Home page: [https://www.gnu.org/software/libtool/](https://www.gnu.org/software/libtool/)
+
+Download: [https://ftpmirror.gnu.org/libtool/libtool-2.5.4.tar.xz](https://ftpmirror.gnu.org/libtool/libtool-2.5.4.tar.xz)
+
+MD5 sum: `22e0a29df8af5fdde276ea3a7d351d30`
+
+## Libxcrypt (4.5.2) - 655 KB:
+
+Home page: [https://github.com/besser82/libxcrypt/](https://github.com/besser82/libxcrypt/)
+
+Download: [https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz](https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz)
+
+MD5 sum: `25e888919ddcd153a07daa95224fa436`
+
+## Linux (6.18.10) - 150,743 KB:
+
+Home page: [https://www.kernel.org/](https://www.kernel.org/)
+
+Download: [https://www.kernel.org/pub/linux/kernel/v6.x/linux-6.18.10.tar.xz](https://www.kernel.org/pub/linux/kernel/v6.x/linux-6.18.10.tar.xz)
+
+MD5 sum: `660e706a43f634b1fcd911f8839d2f61`
 
 ## Lz4 (1.10.0) - 379 KB:
 
@@ -415,9 +578,17 @@ MD5 sum: `49600a5739d382c648b1a317e4b57446`
 
 Home page: [https://sqlite.org](https://sqlite.org)
 
-Download: [https://anduin.linuxfromscratch.org/LFS/sqlite-doc-3510200.tar.xz](https://anduin.linuxfromscratch.org/LFS/sqlite-doc-3510200.tar.xz)
+Download: [https://sqlite.org/2026/sqlite-doc-3510200.zip](https://sqlite.org/2026/sqlite-doc-3510200.zip)
 
-MD5 sum: `6f798c5dcd409ee563684c70be7e16fe`
+*Optional; used only if you want the SQLite API reference installed on the system. The archive is a zip file, so verify its checksum after downloading.*
+
+## Systemd (259.1) - 16,870 KB:
+
+Home page: [https://systemd.io](https://systemd.io)
+
+Download: [https://github.com/systemd/systemd/archive/v259.1/systemd-259.1.tar.gz](https://github.com/systemd/systemd/archive/v259.1/systemd-259.1.tar.gz)
+
+MD5 sum: `623f73826e7702ac08c57febb9d20431`
 
 ## Tar (1.35) - 2,263 KB:
 
@@ -493,7 +664,7 @@ MD5 sum: `89a8e82cfd2ad948b349c0a69c494463`
 
 Home page: [https://tukaani.org/xz](https://tukaani.org/xz)
 
-Download: [https://github.com//tukaani-project/xz/releases/download/v5.8.2/xz-5.8.2.tar.xz](https://github.com//tukaani-project/xz/releases/download/v5.8.2/xz-5.8.2.tar.xz)
+Download: [https://github.com/tukaani-project/xz/releases/download/v5.8.2/xz-5.8.2.tar.xz](https://github.com/tukaani-project/xz/releases/download/v5.8.2/xz-5.8.2.tar.xz)
 
 MD5 sum: `87c8bb8addf7189d3a51f6a5f03163fc`
 

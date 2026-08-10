@@ -1,13 +1,13 @@
-# 075-GDBM
+# 075: GDBM
 
-## Purpose
+## Overview
 The GDBM package contains the GNU Database Manager. This is a library of database functions that use extensible hashing and work similar to the standard UNIX dbm.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for GDBM-1.26 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf gdbm-1.26.tar.gz
@@ -25,9 +25,7 @@ The GDBM package contains the GNU Database Manager. This is a library of databas
    make install
    ```
 
-## Expected Outcome
+## Verification
 The GDBM library and utilities are installed in `/usr/lib` and `/usr/bin`.
 
 [⬅️ Previous Step](074-Libtool.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](076-Gperf.md)
-
-Built with ❤️ for ScratchOS.

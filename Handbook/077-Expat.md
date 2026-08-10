@@ -1,13 +1,13 @@
-# 077-Expat
+# 077: Expat
 
-## Purpose
+## Overview
 The Expat package contains a stream-oriented C library for parsing XML.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Expat-2.7.4 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf expat-2.7.4.tar.xz
@@ -25,9 +25,7 @@ The Expat package contains a stream-oriented C library for parsing XML.
    make install
    ```
 
-## Expected Outcome
+## Verification
 The Expat library and documentation are installed.
 
 [⬅️ Previous Step](076-Gperf.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](078-Inetutils.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 088-Python
+# 088: Python
 
-## Purpose
+## Overview
 The Python package contains the Python development environment. This includes the interpreter, the standard library, and several modules.
 
-## Prerequisites
+## Before You Begin
 - Libffi, GDBM, and OpenSSL must be installed.
 - Sources for Python-3.14.3 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf Python-3.14.3.tar.xz
@@ -30,9 +30,7 @@ The Python package contains the Python development environment. This includes th
    ln -sv python3.14 /usr/bin/python
    ```
 
-## Expected Outcome
+## Verification
 The Python interpreter and standard library are installed.
 
 [⬅️ Previous Step](087-Libffi.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](089-Flit-core.md)
-
-Built with ❤️ for ScratchOS.

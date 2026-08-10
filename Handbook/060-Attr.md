@@ -1,13 +1,13 @@
-# 060-Attr
+# 060: Attr
 
-## Purpose
+## Overview
 The Attr package contains programs for administering extended attributes on filesystem objects.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Attr-2.5.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf attr-2.5.2.tar.gz
@@ -26,9 +26,7 @@ The Attr package contains programs for administering extended attributes on file
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `attr` utility and library are installed.
 
 [⬅️ Previous Step](059-MPC-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](061-Acl.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,12 +1,12 @@
-# 038-Essential-Symlinks
+# 038: Essential-Symlinks
 
-## Purpose
+## Overview
 Essential symlinks are needed to maintain compatibility with standard Linux conventions and to ensure the system can find important files.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 
-## Step-by-Step Procedure
+## Procedure
 1. Create symlinks for binaries:
    ```bash
    ln -sfv /usr/bin/bash /bin/sh
@@ -29,9 +29,7 @@ Essential symlinks are needed to maintain compatibility with standard Linux conv
    ln -sfv /run/lock /var/lock
    ```
 
-## Expected Outcome
+## Verification
 The critical symlinks are in place, ensuring the system can find binaries and libraries.
 
 [⬅️ Previous Step](037-Creating-Dirs-Final.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](039-Essential-Files.md)
-
-Built with ❤️ for ScratchOS.

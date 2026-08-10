@@ -1,13 +1,13 @@
 # 010: Setting the Password and Switching Users
 
-## Purpose
+## Overview
 After creating the `sos` user, you must set a password for it so that you can log in or switch to that account. This step prepares the unprivileged environment where the core **ScratchOS (SOS)** components will be built.
 
-## Prerequisites
+## Before You Begin
 - The `sos` user must already be created.
 - Root privileges on the host system.
 
-## Step-by-Step Procedure
+## Procedure
 1.  **Set the Password for 'sos':**
     As `root`, use the `passwd` command to set a secure password for the new user.
     ```bash
@@ -22,10 +22,8 @@ After creating the `sos` user, you must set a password for it so that you can lo
     ```
     - The `-` (dash) ensures that a login shell is started, loading the user's environment profile.
 
-## Expected Outcome
+## Verification
 The `sos` user has a password, and you are now logged into a shell session as the `sos` user, ready to begin building the toolchain.
 
 ---
 [⬅️ Previous Step](./009-Changing-Ownership.md) | [🏠 Index](./000-Index.md) | [Next Step ➡️](./011-Initial-Ownership.md)
-
-*Built with ❤️ and source code by the ScratchOS Team.*

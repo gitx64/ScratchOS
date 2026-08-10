@@ -1,13 +1,13 @@
-# 079-Perl
+# 079: Perl
 
-## Purpose
+## Overview
 The Perl package contains the Practical Extraction and Report Language. It is used for system administration and is a dependency for many other packages.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Perl-5.42.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf perl-5.42.0.tar.xz
@@ -33,9 +33,7 @@ The Perl package contains the Practical Extraction and Report Language. It is us
    make install
    ```
 
-## Expected Outcome
+## Verification
 The Perl interpreter and standard library are installed.
 
 [⬅️ Previous Step](078-Inetutils.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](080-XML-Parser.md)
-
-Built with ❤️ for ScratchOS.

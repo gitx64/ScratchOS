@@ -1,13 +1,13 @@
-# 050-M4-Native
+# 050: M4-Native
 
-## Purpose
+## Overview
 The M4 package contains a macro processor. This is the final, native installation of the package.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for M4-1.4.21 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf m4-1.4.21.tar.xz
@@ -23,9 +23,7 @@ The M4 package contains a macro processor. This is the final, native installatio
    make install
    ```
 
-## Expected Outcome
+## Verification
 The native `m4` binary is installed in `/usr/bin`.
 
 [⬅️ Previous Step](049-Readline.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](051-Bc.md)
-
-Built with ❤️ for ScratchOS.

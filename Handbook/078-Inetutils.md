@@ -1,17 +1,17 @@
-# 078-Inetutils
+# 078: Inetutils
 
-## Purpose
+## Overview
 The Inetutils package contains programs for basic networking, such as `ping`, `telnet`, `ftp`, and `hostname`.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
-- Sources for Inetutils-2.6 must be available.
+- Sources for Inetutils-2.7 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
-   tar -xf inetutils-2.6.tar.xz
-   cd inetutils-2.6
+   tar -xf inetutils-2.7.tar.xz
+   cd inetutils-2.7
    ```
 2. Configure for the system:
    ```bash
@@ -36,9 +36,7 @@ The Inetutils package contains programs for basic networking, such as `ping`, `t
    mv -v /usr/bin/ifconfig /usr/sbin
    ```
 
-## Expected Outcome
+## Verification
 The basic networking utilities are installed.
 
 [⬅️ Previous Step](077-Expat.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](079-Perl.md)
-
-Built with ❤️ for ScratchOS.

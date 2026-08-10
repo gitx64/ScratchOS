@@ -1,17 +1,17 @@
-# 087-Libffi
+# 087: Libffi
 
-## Purpose
+## Overview
 The Libffi package provides a portable, high-level programming interface to various calling conventions. This allows a programmer to call any function specified by a call interface description at runtime.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
-- Sources for Libffi-3.4.7 must be available.
+- Sources for Libffi-3.5.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
-   tar -xf libffi-3.4.7.tar.gz
-   cd libffi-3.4.7
+   tar -xf libffi-3.5.2.tar.gz
+   cd libffi-3.5.2
    ```
 2. Configure for the system:
    ```bash
@@ -25,9 +25,7 @@ The Libffi package provides a portable, high-level programming interface to vari
    make install
    ```
 
-## Expected Outcome
+## Verification
 The Libffi library is installed in `/usr/lib`.
 
 [⬅️ Previous Step](086-Libelf.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](088-Python.md)
-
-Built with ❤️ for ScratchOS.

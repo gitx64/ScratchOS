@@ -1,12 +1,12 @@
 # 003: Required Host Packages
 
-## Purpose
+## Overview
 The build process of **ScratchOS (SOS)** relies on specific versions of development tools present on the host machine. This step ensures all required packages are present and meet the minimum version requirements.
 
-## Prerequisites
+## Before You Begin
 - A functional host Linux system as described in [002: Preparing the Host Machine](./002-Preparing-Host.md).
 
-## Step-by-Step Procedure
+## Procedure
 Ensure the following packages are installed on your host system:
 
 1.  **Bash-3.2** (Check with `bash --version`)
@@ -30,10 +30,8 @@ Ensure the following packages are installed on your host system:
 19. **Texinfo-5.0** (Check with `makeinfo --version`)
 20. **Xz-5.0.0** (Check with `xz --version`)
 
-## Expected Outcome
+## Verification
 All host tools are present and verified. Failure to meet these minimums may cause the build process to fail in later, more time-consuming stages.
 
 ---
 [⬅️ Previous Step](./002-Preparing-Host.md) | [🏠 Index](./000-Index.md) | [Next Step ➡️](./004-Download-Packages.md)
-
-*Built with ❤️ and source code by the ScratchOS Team.*

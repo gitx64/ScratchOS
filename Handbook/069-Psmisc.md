@@ -1,13 +1,13 @@
-# 069-Psmisc
+# 069: Psmisc
 
-## Purpose
+## Overview
 The Psmisc package contains programs for displaying information about running processes.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Psmisc-23.7 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf psmisc-23.7.tar.xz
@@ -23,9 +23,7 @@ The Psmisc package contains programs for displaying information about running pr
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `fuser`, `killall`, and `pstree` utilities are installed in `/usr/bin`.
 
 [⬅️ Previous Step](068-Sed-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](070-Gettext.md)
-
-Built with ❤️ for ScratchOS.

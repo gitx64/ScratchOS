@@ -1,17 +1,17 @@
-# 085-Kmod
+# 085: Kmod
 
-## Purpose
+## Overview
 The Kmod package contains libraries and utilities for loading, inserting, and removing kernel modules.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
-- Sources for Kmod-34 must be available.
+- Sources for Kmod-34.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
-   tar -xf kmod-34.tar.xz
-   cd kmod-34
+   tar -xf kmod-34.2.tar.xz
+   cd kmod-34.2
    ```
 2. Configure for the system:
    ```bash
@@ -36,9 +36,7 @@ The Kmod package contains libraries and utilities for loading, inserting, and re
    ln -sfv kmod /usr/bin/lsmod
    ```
 
-## Expected Outcome
+## Verification
 The kernel module management utilities are installed.
 
 [⬅️ Previous Step](084-OpenSSL.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](086-Libelf.md)
-
-Built with ❤️ for ScratchOS.

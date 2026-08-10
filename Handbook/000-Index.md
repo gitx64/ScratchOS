@@ -144,4 +144,3 @@ Welcome to the **ScratchOS Handbook**. This guide provides a step-by-step, begin
 - [131-Conclusion](131-Conclusion.md)
 
 ---
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 019-Ncurses
+# 019: Ncurses
 
-## Purpose
+## Overview
 The Ncurses package provides a terminal-independent way of writing and displaying text on a terminal screen.
 
-## Prerequisites
+## Before You Begin
 - The cross-toolchain must be installed.
 - Sources for Ncurses-6.6 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf ncurses-6.6.tar.gz
@@ -36,9 +36,7 @@ The Ncurses package provides a terminal-independent way of writing and displayin
    sed -e 's/^#import/import/' -i $SOS/usr/bin/ncursesw6-config
    ```
 
-## Expected Outcome
+## Verification
 The Ncurses libraries and terminfo database are installed in `$SOS/usr/lib` and `$SOS/usr/share/terminfo`.
 
 [⬅️ Previous Step](018-M4.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](020-Bash.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 017-Libstdc-Pass-1
+# 017: Libstdc-Pass-1
 
-## Purpose
+## Overview
 The Libstdc++ package contains the standard C++ library. This first pass builds the library as a cross-compiled component.
 
-## Prerequisites
+## Before You Begin
 - GCC (Pass 1) and Glibc must be installed.
 - Sources for GCC-15.2.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract GCC sources and enter the Libstdc++ directory:
    ```bash
    tar -xf gcc-15.2.0.tar.xz
@@ -32,9 +32,7 @@ The Libstdc++ package contains the standard C++ library. This first pass builds 
    make DESTDIR=$SOS install
    ```
 
-## Expected Outcome
+## Verification
 The C++ library headers and libraries are installed in `$SOS/usr/lib`.
 
 [⬅️ Previous Step](016-Glibc.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](018-M4.md)
-
-Built with ❤️ for ScratchOS.

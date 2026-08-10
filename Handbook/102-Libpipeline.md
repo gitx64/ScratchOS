@@ -1,13 +1,13 @@
-# 102-Libpipeline
+# 102: Libpipeline
 
-## Purpose
+## Overview
 The Libpipeline package contains a library for manipulating pipelines of subprocesses in a flexible and convenient way.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Libpipeline-1.5.8 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf libpipeline-1.5.8.tar.gz
@@ -23,9 +23,7 @@ The Libpipeline package contains a library for manipulating pipelines of subproc
    make install
    ```
 
-## Expected Outcome
+## Verification
 The Libpipeline library is installed.
 
 [⬅️ Previous Step](101-Kbd.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](103-Make-Native.md)
-
-Built with ❤️ for ScratchOS.

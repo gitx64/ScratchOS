@@ -1,13 +1,13 @@
-# 040-Base-System-Intro
+# 040: Base-System-Intro
 
-## Purpose
+## Overview
 This chapter marks the beginning of the final build. We are now inside the chroot environment, and we will build the permanent system that will eventually boot.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - The directory structure, symlinks, and essential files must be created.
 
-## Step-by-Step Procedure
+## Procedure
 In this phase, we will build over 70 packages. These packages form the core of ScratchOS.
 The general procedure for each package is:
 1. Extract the source archive.
@@ -17,9 +17,7 @@ The general procedure for each package is:
 
 We will start with basic libraries and utilities.
 
-## Expected Outcome
+## Verification
 The beginning of a functional, native ScratchOS base system.
 
 [⬅️ Previous Step](039-Essential-Files.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](041-Man-pages.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 056-Binutils-Native
+# 056: Binutils-Native
 
-## Purpose
+## Overview
 The Binutils package contains a linker, an assembler, and other tools for handling object files. This is the final, native installation.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Binutils-2.46.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf binutils-2.46.0.tar.xz
@@ -41,9 +41,7 @@ The Binutils package contains a linker, an assembler, and other tools for handli
    rm -fv /usr/lib/lib{bfd,ctf,ctf-nobfd,gprofng,opcodes,sframe}.a
    ```
 
-## Expected Outcome
+## Verification
 The native Binutils are installed in `/usr/bin` and `/usr/lib`.
 
 [⬅️ Previous Step](055-DejaGNU.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](057-GMP-Native.md)
-
-Built with ❤️ for ScratchOS.

@@ -1,13 +1,13 @@
-# 097-Findutils-Native
+# 097: Findutils-Native
 
-## Purpose
+## Overview
 The Findutils package contains programs to find files. This is the final, native installation of the package.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Findutils-4.10.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf findutils-4.10.0.tar.xz
@@ -23,9 +23,7 @@ The Findutils package contains programs to find files. This is the final, native
    make install
    ```
 
-## Expected Outcome
+## Verification
 The native `find` and `xargs` binaries are installed in `/usr/bin`.
 
 [⬅️ Previous Step](096-Gawk-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](098-Groff.md)
-
-Built with ❤️ for ScratchOS.

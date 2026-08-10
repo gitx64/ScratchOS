@@ -1,13 +1,13 @@
-# 026-Grep
+# 026: Grep
 
-## Purpose
+## Overview
 The Grep package contains programs for searching through files.
 
-## Prerequisites
+## Before You Begin
 - The cross-toolchain must be installed.
 - Sources for Grep-3.12 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf grep-3.12.tar.xz
@@ -25,9 +25,7 @@ The Grep package contains programs for searching through files.
    make DESTDIR=$SOS install
    ```
 
-## Expected Outcome
+## Verification
 The `grep` binary is installed in `$SOS/usr/bin`.
 
 [⬅️ Previous Step](025-Gawk.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](027-Gzip.md)
-
-Built with ❤️ for ScratchOS.

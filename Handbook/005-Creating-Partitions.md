@@ -1,14 +1,14 @@
 # 005: Creating Partitions and Filesystems
 
-## Purpose
+## Overview
 Before building **ScratchOS (SOS)**, you must prepare a dedicated disk partition to house the new system. This step involves creating the physical partition on your disk and then formatting it with a filesystem so that it can store the SOS files.
 
-## Prerequisites
+## Before You Begin
 - A host Linux system with root privileges.
 - A target hard disk (e.g., `/dev/vdb` or `/dev/sdb`).
 - **CAUTION:** Partitioning a disk will destroy any existing data on the target drive. Ensure you have backups and are targeting the correct device.
 
-## Step-by-Step Procedure
+## Procedure
 1.  **Partition the Disk:**
     Use a partitioning tool like `cfdisk` or `fdisk` to create a new partition on your target disk. We recommend `cfdisk` for its ease of use.
     ```bash
@@ -30,10 +30,8 @@ Before building **ScratchOS (SOS)**, you must prepare a dedicated disk partition
     ```
     *Note: Replace `/dev/vdb2` with your actual swap partition name.*
 
-## Expected Outcome
+## Verification
 The target disk is partitioned, and an `ext4` filesystem is created on the primary SOS partition, ready to be mounted.
 
 ---
 [⬅️ Previous Step](./004-Download-Packages.md) | [🏠 Index](./000-Index.md) | [Next Step ➡️](./006-Mounting-Partitions.md)
-
-*Built with ❤️ and source code by the ScratchOS Team.*

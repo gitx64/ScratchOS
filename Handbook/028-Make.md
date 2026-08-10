@@ -1,13 +1,13 @@
-# 028-Make
+# 028: Make
 
-## Purpose
+## Overview
 The Make package contains a program for controlling the generation of executables and other non-source files of a program from the program's source files.
 
-## Prerequisites
+## Before You Begin
 - The cross-toolchain must be installed.
 - Sources for Make-4.4.1 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf make-4.4.1.tar.gz
@@ -26,9 +26,7 @@ The Make package contains a program for controlling the generation of executable
    make DESTDIR=$SOS install
    ```
 
-## Expected Outcome
+## Verification
 The `make` binary is installed in `$SOS/usr/bin`.
 
 [⬅️ Previous Step](027-Gzip.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](029-Patch.md)
-
-Built with ❤️ for ScratchOS.

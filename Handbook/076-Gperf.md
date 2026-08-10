@@ -1,21 +1,21 @@
-# 076-Gperf
+# 076: Gperf
 
-## Purpose
+## Overview
 The Gperf package generates a perfect hash function from a key set.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
-- Sources for Gperf-3.1 must be available.
+- Sources for Gperf-3.3 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
-   tar -xf gperf-3.1.tar.gz
-   cd gperf-3.1
+   tar -xf gperf-3.3.tar.gz
+   cd gperf-3.3
    ```
 2. Configure for the system:
    ```bash
-   ./configure --prefix=/usr --docdir=/usr/share/doc/gperf-3.1
+   ./configure --prefix=/usr --docdir=/usr/share/doc/gperf-3.3
    ```
 3. Build and install:
    ```bash
@@ -23,9 +23,7 @@ The Gperf package generates a perfect hash function from a key set.
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `gperf` binary is installed in `/usr/bin`.
 
 [⬅️ Previous Step](075-GDBM.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](077-Expat.md)
-
-Built with ❤️ for ScratchOS.

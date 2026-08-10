@@ -1,13 +1,13 @@
-# 106-Texinfo
+# 106: Texinfo
 
-## Purpose
+## Overview
 The Texinfo package contains programs for reading, writing, and converting info pages.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Texinfo-7.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf texinfo-7.2.tar.xz
@@ -24,9 +24,7 @@ The Texinfo package contains programs for reading, writing, and converting info 
    make TEXMF=/usr/share/texmf install-tex
    ```
 
-## Expected Outcome
+## Verification
 The `makeinfo`, `install-info`, and `info` programs are installed.
 
 [⬅️ Previous Step](105-Tar-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](107-Vim.md)
-
-Built with ❤️ for ScratchOS.

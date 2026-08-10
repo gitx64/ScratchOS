@@ -1,13 +1,13 @@
-# 022-Diffutils
+# 022: Diffutils
 
-## Purpose
+## Overview
 The Diffutils package contains programs that show the differences between files or directories.
 
-## Prerequisites
+## Before You Begin
 - The cross-toolchain must be installed.
 - Sources for Diffutils-3.12 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf diffutils-3.12.tar.xz
@@ -25,9 +25,7 @@ The Diffutils package contains programs that show the differences between files 
    make DESTDIR=$SOS install
    ```
 
-## Expected Outcome
+## Verification
 The `diff` and `cmp` binaries are installed in `$SOS/usr/bin`.
 
 [⬅️ Previous Step](021-Coreutils.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](023-File.md)
-
-Built with ❤️ for ScratchOS.

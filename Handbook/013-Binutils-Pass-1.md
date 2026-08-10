@@ -1,14 +1,14 @@
-# 013-Binutils-Pass-1
+# 013: Binutils-Pass-1
 
-## Purpose
+## Overview
 The Binutils package contains a linker, an assembler, and other tools for handling object files. This is the first package we build for the cross-toolchain.
 
-## Prerequisites
+## Before You Begin
 - You must be logged in as the `sos` user.
 - The `$SOS` environment variable must be set.
 - Sources for Binutils-2.46.0 must be available in `$SOS/sources`.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf binutils-2.46.0.tar.xz
@@ -35,9 +35,7 @@ The Binutils package contains a linker, an assembler, and other tools for handli
    make install
    ```
 
-## Expected Outcome
+## Verification
 The Binutils cross-linker and assembler are installed in `$SOS/tools`.
 
 [⬅️ Previous Step](012-Cross-Toolchain-Intro.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](014-GCC-Pass-1.md)
-
-Built with ❤️ for ScratchOS.

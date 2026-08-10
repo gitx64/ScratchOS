@@ -1,13 +1,13 @@
-# 094-Check
+# 094: Check
 
-## Purpose
+## Overview
 The Check package contains a unit testing framework for C.
 
-## Prerequisites
+## Before You Begin
 - You must be inside the `chroot` environment.
 - Sources for Check-0.15.2 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf check-0.15.2.tar.gz
@@ -23,9 +23,7 @@ The Check package contains a unit testing framework for C.
    make install
    ```
 
-## Expected Outcome
+## Verification
 The `check` library is installed in `/usr/lib`.
 
 [⬅️ Previous Step](093-Coreutils-Native.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](095-Diffutils-Native.md)
-
-Built with ❤️ for ScratchOS.

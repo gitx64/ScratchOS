@@ -1,13 +1,13 @@
-# 089-Flit-core
+# 089: Flit-core
 
-## Purpose
+## Overview
 The Flit-core package provides a build backend for Python packages. It is used by many other Python packages during their installation.
 
-## Prerequisites
+## Before You Begin
 - Python must be installed.
 - Sources for Flit-core-3.12.0 must be available.
 
-## Step-by-Step Procedure
+## Procedure
 1. Extract the sources:
    ```bash
    tar -xf flit_core-3.12.0.tar.gz
@@ -22,9 +22,7 @@ The Flit-core package provides a build backend for Python packages. It is used b
    pip3 install --no-index --no-user --find-links dist flit_core
    ```
 
-## Expected Outcome
+## Verification
 The `flit_core` Python package is installed.
 
 [⬅️ Previous Step](088-Python.md) | [🏠 Index](000-Index.md) | [Next Step ➡️](090-Wheel.md)
-
-Built with ❤️ for ScratchOS.

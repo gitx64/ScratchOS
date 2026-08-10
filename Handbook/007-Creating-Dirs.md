@@ -1,13 +1,13 @@
 # 007: Creating the Limited Directory Layout
 
-## Purpose
+## Overview
 Before building the core of **ScratchOS (SOS)**, you must establish a basic directory structure on your new partition. This structure is essential for the temporary tools and the final system, providing a place for binaries, libraries, and configuration files.
 
-## Prerequisites
+## Before You Begin
 - The **SOS** partition successfully mounted at `$SOS`.
 - Root privileges on the host system.
 
-## Step-by-Step Procedure
+## Procedure
 Run the following commands as `root` to create the initial directory layout and necessary symlinks:
 
 1.  **Create the Core Directories:**
@@ -37,10 +37,8 @@ Run the following commands as `root` to create the initial directory layout and 
     mkdir -pv $SOS/tools
     ```
 
-## Expected Outcome
+## Verification
 The initial directory structure is established on the **SOS** partition, including the `usr`, `etc`, `var`, and `tools` directories along with the necessary symlinks.
 
 ---
 [⬅️ Previous Step](./006-Mounting-Partitions.md) | [🏠 Index](./000-Index.md) | [Next Step ➡️](./008-Adding-User.md)
-
-*Built with ❤️ and source code by the ScratchOS Team.*
