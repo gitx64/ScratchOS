@@ -1,51 +1,232 @@
-
 site_name: ScratchOS Handbook
-site_description: Build your own Linux distribution from scratch.
+site_description: A practical, step-by-step guide to building a Linux system from source.
 site_author: Astik Goswami
+site_url: https://gitx64.github.io/ScratchOS/
 
 repo_name: gitx64/ScratchOS
 repo_url: https://github.com/gitx64/ScratchOS
+edit_uri: edit/main/Handbook/
 
 docs_dir: Handbook
 site_dir: site
 
 theme:
   name: material
+  language: en
+  font: false
   features:
     - navigation.instant
+    - navigation.tracking
     - navigation.sections
+    - navigation.expand
     - navigation.top
     - navigation.footer
+    - navigation.path
+    - toc.follow
     - content.code.copy
+    - content.code.annotate
     - search.suggest
     - search.highlight
 
   palette:
-    - scheme: slate
-      primary: blue
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
       accent: cyan
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
 
-    - scheme: default
-      primary: blue
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
       accent: cyan
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
 
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/monitor
+        name: Use system preference
+
 nav:
-  - Home: 000-Index.md
+  - Start here: 000-Index.md
+
+  - Part 1 — Preparation:
+      - 001-Introduction.md
+      - 002-Preparing-Host.md
+      - 003-Required-Packages.md
+      - 004-Download-Packages.md
+      - 005-Creating-Partitions.md
+      - 006-Mounting-Partitions.md
+      - 007-Creating-Dirs.md
+      - 008-Adding-User.md
+      - 009-Changing-Ownership.md
+      - 010-Setting-Password.md
+      - 011-Initial-Ownership.md
+
+  - Part 2 — Cross-toolchain and temporary tools:
+      - 012-Cross-Toolchain-Intro.md
+      - 013-Binutils-Pass-1.md
+      - 014-GCC-Pass-1.md
+      - 015-Linux-API-Headers.md
+      - 016-Glibc.md
+      - 017-Libstdc-Pass-1.md
+      - 018-M4.md
+      - 019-Ncurses.md
+      - 020-Bash.md
+      - 021-Coreutils.md
+      - 022-Diffutils.md
+      - 023-File.md
+      - 024-Findutils.md
+      - 025-Gawk.md
+      - 026-Grep.md
+
+  - Part 3 — Final temporary tools and chroot:
+      - 027-Gzip.md
+      - 028-Make.md
+      - 029-Patch.md
+      - 030-Sed.md
+      - 031-Tar.md
+      - 032-Xz.md
+      - 033-Binutils-Pass-2.md
+      - 034-GCC-Pass-2.md
+      - 035-Entering-Chroot.md
+      - 036-Virtual-FS.md
+      - 037-Creating-Dirs-Final.md
+      - 038-Essential-Symlinks.md
+      - 039-Essential-Files.md
+
+  - Part 4 — Native base system:
+      - 040-Base-System-Intro.md
+      - 041-Man-pages.md
+      - 042-Iana-Etc.md
+      - 043-Glibc-Native.md
+      - 044-Zlib.md
+      - 045-Bzip2.md
+      - 046-Xz-Native.md
+      - 047-Zstd.md
+      - 048-File-Native.md
+      - 049-Readline.md
+      - 050-M4-Native.md
+      - 051-Bc.md
+      - 052-Flex.md
+      - 053-Tcl.md
+      - 054-Expect.md
+      - 055-DejaGNU.md
+      - 056-Binutils-Native.md
+      - 057-GMP-Native.md
+      - 058-MPFR-Native.md
+      - 059-MPC-Native.md
+      - 060-Attr.md
+      - 061-Acl.md
+      - 062-Libcap.md
+      - 063-Libxcrypt.md
+      - 064-Shadow.md
+      - 065-GCC-Native.md
+      - 066-Pkgconf.md
+      - 067-Ncurses-Native.md
+      - 068-Sed-Native.md
+      - 069-Psmisc.md
+      - 070-Gettext.md
+      - 071-Bison.md
+      - 072-Grep-Native.md
+      - 073-Bash-Native.md
+      - 074-Libtool.md
+      - 075-GDBM.md
+      - 076-Gperf.md
+      - 077-Expat.md
+      - 078-Inetutils.md
+      - 079-Perl.md
+      - 080-XML-Parser.md
+      - 081-Intltool.md
+      - 082-Autoconf.md
+      - 083-Automake.md
+      - 084-OpenSSL.md
+      - 085-Kmod.md
+      - 086-Libelf.md
+      - 087-Libffi.md
+      - 088-Python.md
+      - 089-Flit-core.md
+      - 090-Wheel.md
+      - 091-Ninja.md
+      - 092-Meson.md
+      - 093-Coreutils-Native.md
+      - 094-Check.md
+      - 095-Diffutils-Native.md
+      - 096-Gawk-Native.md
+      - 097-Findutils-Native.md
+      - 098-Groff.md
+      - 099-Gzip-Native.md
+      - 100-IPRoute2.md
+      - 101-Kbd.md
+      - 102-Libpipeline.md
+      - 103-Make-Native.md
+      - 104-Patch-Native.md
+      - 105-Tar-Native.md
+      - 106-Texinfo.md
+      - 107-Vim.md
+      - 108-MarkupSafe.md
+      - 109-Jinja2.md
+      - 110-Systemd.md
+      - 111-D-Bus.md
+      - 112-Man-DB.md
+      - 113-Procps.md
+      - 114-Util-linux.md
+      - 115-E2fsprogs.md
+      - 116-Stripping.md
+      - 117-Cleanup.md
+
+  - Part 5 — Configuration and boot:
+      - 118-General-Network.md
+      - 119-Hosts-File.md
+      - 120-Managing-Devices.md
+      - 121-System-Clock.md
+      - 122-Linux-Console.md
+      - 123-System-Locale.md
+      - 124-Inputrc.md
+      - 125-Shells-File.md
+      - 126-Fstab.md
+      - 127-Linux-Kernel.md
+      - 128-GRUB-Setup.md
+      - 129-Release-File.md
+      - 130-Final-Cleanup.md
+      - 131-Conclusion.md
 
 plugins:
   - search
 
 markdown_extensions:
   - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      title: On this page
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.highlight:
       anchor_linenums: true
-  - toc:
-      permalink: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_css:
+  - stylesheets/reader.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/gitx64/ScratchOS
+      name: ScratchOS on GitHub
+
+copyright: Copyright &copy; Astik Goswami
