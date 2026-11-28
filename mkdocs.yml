@@ -53,7 +53,8 @@ theme:
         name: Use system preference
 
 nav:
-  - Start here: 000-Index.md
+  - Home: index.md
+  - Chapter index: 000-Index.md
 
   - Preparation:
       - 001-Introduction: 001-Introduction.md
